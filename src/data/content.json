@@ -752,12 +752,12 @@
   ],
   "events": [
     {
-      "title": "Vocal Show — Амина Бегоева",
+      "title": "Vocal Show — OSMAN",
       "subtitle": "Живой вокал на первом этаже",
-      "date": "27.11",
+      "date": "04.12",
       "weekday": "Пятница",
       "time": "21:00",
-      "poster": "/images/events/vocal-show-amina-begoeva-27-11.jpg",
+      "poster": "/images/events/vocal-show-osman-04-12.jpg",
       "posterHasInfo": true,
       "lineup": [
         "Живой вокал",
@@ -766,12 +766,12 @@
       "featured": false
     },
     {
-      "title": "Vocal Show — LARIONA",
+      "title": "Vocal Show — Алена Зотова",
       "subtitle": "Живой вокал на первом этаже",
-      "date": "28.11",
+      "date": "05.12",
       "weekday": "Суббота",
       "time": "21:00",
-      "poster": "/images/events/vocal-show-lariona-28-11.jpg",
+      "poster": "/images/events/vocal-show-alena-zotova-05-12.jpg",
       "posterHasInfo": true,
       "lineup": [
         "Живой вокал",
