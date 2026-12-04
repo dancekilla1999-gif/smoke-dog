@@ -7,6 +7,12 @@ const GUID = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i;
 const NIL_GUID = "00000000-0000-0000-0000-000000000000";
 const REQUEST_ID = /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
 const SITE_ID = /^(?:dish|bar)-[0-9]{3,5}$/;
+// Retired QR menu items must stay unavailable for carts opened before the update.
+const removedMenuItems = [
+  "dish-008", "dish-009", "dish-014", "dish-019", "dish-024", "dish-025", "dish-026", "dish-042", "dish-050", "dish-051",
+  "dish-052", "dish-053", "dish-059", "dish-061", "dish-063", "dish-067", "dish-068", "dish-070", "dish-092", "dish-094",
+  "dish-073", "dish-075", "dish-077", "dish-080", "dish-081", "dish-082",
+];
 type Row = Record<string, unknown>;
 const record = (value: unknown): Row | undefined => value && typeof value === "object" && !Array.isArray(value) ? value as Row : undefined;
 function records(value: unknown): Row[] {
@@ -21,6 +27,7 @@ export function getOrderContext(token: string | null, env = process.env) {
   const menuId = env.IIKO_EXTERNAL_MENU_ID?.trim();
   const enabled = env.IIKO_ORDERING_ENABLED === "true";
   const allowlist = parseAllowlist(env.IIKO_ORDER_ITEMS_JSON);
+  for (const id of removedMenuItems) allowlist.delete(id);
   if (!table || !config.organizationId || !config.terminalGroupId || config.missing.length
     || !menuId || !/^\d{1,18}$/.test(menuId) || !Number.isSafeInteger(Number(menuId))
     || Number(menuId) <= 0 || !allowlist.size) return undefined;
