@@ -752,26 +752,23 @@
   ],
   "events": [
     {
-      "title": "Vocal Show — OSMAN",
-      "subtitle": "Живой вокал на первом этаже",
-      "date": "04.12",
+      "title": "SMOKE DOG закрыт",
+      "subtitle": "11 декабря оба этажа SMOKE DOG закрыты на спецобслуживание",
+      "date": "11.12",
       "weekday": "Пятница",
-      "time": "21:00",
-      "poster": "/images/events/vocal-show-osman-04-12.jpg",
+      "time": "",
+      "poster": "/images/events/smoke-dog-closed-11-12.jpg",
       "posterHasInfo": true,
-      "lineup": [
-        "Живой вокал",
-        "Первый этаж"
-      ],
+      "lineup": [],
       "featured": false
     },
     {
-      "title": "Vocal Show — Алена Зотова",
+      "title": "Vocal Show — Алина Бахшалиева",
       "subtitle": "Живой вокал на первом этаже",
-      "date": "05.12",
+      "date": "12.12",
       "weekday": "Суббота",
       "time": "21:00",
-      "poster": "/images/events/vocal-show-alena-zotova-05-12.jpg",
+      "poster": "/images/events/vocal-show-alina-bahshalieva-12-12.jpg",
       "posterHasInfo": true,
       "lineup": [
         "Живой вокал",

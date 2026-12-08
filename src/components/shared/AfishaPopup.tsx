@@ -220,9 +220,11 @@ export function AfishaPopup() {
                       {afisha.weekday}
                     </span>
                     <p className="mt-1 text-sm text-bone">{afisha.title}</p>
-                    <p className="mt-0.5 text-xs text-ash">
-                      Начало в {afisha.time}
-                    </p>
+                    {afisha.time && (
+                      <p className="mt-0.5 text-xs text-ash">
+                        Начало в {afisha.time}
+                      </p>
+                    )}
                   </figcaption>
                 </figure>
               ))}
