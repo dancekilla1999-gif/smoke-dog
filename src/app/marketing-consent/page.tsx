@@ -7,6 +7,8 @@ import {
   LegalSection,
   operator,
 } from "@/components/shared/LegalDocument";
+import { PREVIOUS_OPERATOR } from "@/lib/legal";
+import { MARKETING_CONSENT_ARCHIVE_HREF } from "@/lib/legalArchive";
 
 export const metadata: Metadata = {
   title: "Согласие на рекламную рассылку",
@@ -76,6 +78,17 @@ export default function MarketingConsentPage() {
           ]}
         />
         <p>4.3. Оператор прекращает рассылку не позднее 3 рабочих дней с момента получения отказа.</p>
+        <p>
+          Предыдущая редакция согласия на рекламную рассылку (редакция от 2 сентября 2026 г.,
+          оператор — {PREVIOUS_OPERATOR}) сохранена в архиве:{" "}
+          <Link
+            href={MARKETING_CONSENT_ARCHIVE_HREF}
+            className="underline decoration-white/30 underline-offset-4 hover:text-gold"
+          >
+            предыдущая редакция
+          </Link>
+          .
+        </p>
       </LegalSection>
     </LegalPage>
   );
