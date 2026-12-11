@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Instagram, Send, MessageCircle } from "lucide-react";
 import { nav, site } from "@/lib/data";
-import { legalDocs } from "@/lib/legal";
+import { legalDocs, operator } from "@/lib/legal";
 
 const socials = [
   { icon: Instagram, href: site.social.instagram, label: "Instagram" },
@@ -109,7 +109,7 @@ export function Footer() {
         </div>
 
         <p className="mt-4 text-xs leading-relaxed text-ash">
-          {site.legalName}. ОГРНИП: уточняется. ИНН: 610104705022. Юридический адрес: {site.address.city}, {site.address.street}.
+          {operator.legalName}. ОГРН: {operator.ogrn}. ИНН: {operator.inn}. КПП: {operator.kpp}. Юридический адрес: {operator.address}.
         </p>
       </div>
     </footer>

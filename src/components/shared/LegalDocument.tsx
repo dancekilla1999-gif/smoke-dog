@@ -87,7 +87,11 @@ export function OperatorDetails() {
         <br />
         ИНН: {operator.inn}
         <br />
-        Адрес: {operator.address}
+        КПП: {operator.kpp}
+        <br />
+        ОГРН: {operator.ogrn}
+        <br />
+        Юридический адрес: {operator.address}
         <br />
         Телефон: {operator.phone}
         <br />

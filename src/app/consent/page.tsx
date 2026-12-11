@@ -7,6 +7,8 @@ import {
   LegalSection,
   operator,
 } from "@/components/shared/LegalDocument";
+import { PREVIOUS_OPERATOR } from "@/lib/legal";
+import { CONSENT_ARCHIVE_HREF } from "@/lib/legalArchive";
 
 export const metadata: Metadata = {
   title: "Согласие на обработку персональных данных",
@@ -116,6 +118,17 @@ export default function ConsentPage() {
           отметки этого поля технически невозможна. Согласие в форме конклюдентных действий
           также считается данным при обращении по телефону или в мессенджерах Заведения
           с целью бронирования.
+        </p>
+        <p>
+          Предыдущая редакция текста согласия (редакция от 2 сентября 2026 г., оператор —{" "}
+          {PREVIOUS_OPERATOR}) сохранена в архиве:{" "}
+          <Link
+            href={CONSENT_ARCHIVE_HREF}
+            className="underline decoration-white/30 underline-offset-4 hover:text-gold"
+          >
+            предыдущая редакция
+          </Link>
+          .
         </p>
       </LegalSection>
     </LegalPage>
