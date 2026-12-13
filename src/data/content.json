@@ -753,22 +753,22 @@
   "events": [
     {
       "title": "SMOKE DOG закрыт",
-      "subtitle": "11 декабря оба этажа SMOKE DOG закрыты на спецобслуживание",
-      "date": "11.12",
-      "weekday": "Пятница",
+      "subtitle": "17 и 18 декабря SMOKE DOG закрыт весь день на спецобслуживание, ждём вас 19 декабря",
+      "date": "18.12",
+      "weekday": "Чт–Пт",
       "time": "",
-      "poster": "/images/events/smoke-dog-closed-11-12.jpg",
+      "poster": "/images/events/smoke-dog-closed-17-18-12.jpg",
       "posterHasInfo": true,
       "lineup": [],
       "featured": false
     },
     {
-      "title": "Vocal Show — Алина Бахшалиева",
+      "title": "Vocal Show — Алена Зотова",
       "subtitle": "Живой вокал на первом этаже",
-      "date": "12.12",
+      "date": "19.12",
       "weekday": "Суббота",
       "time": "21:00",
-      "poster": "/images/events/vocal-show-alina-bahshalieva-12-12.jpg",
+      "poster": "/images/events/vocal-show-alena-zotova-19-12.jpg",
       "posterHasInfo": true,
       "lineup": [
         "Живой вокал",
