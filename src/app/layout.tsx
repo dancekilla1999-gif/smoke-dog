@@ -17,6 +17,7 @@ import { ScrollProgress } from "@/components/shared/ScrollProgress";
 import { FloatingReserve } from "@/components/shared/FloatingReserve";
 import { CookieBanner } from "@/components/shared/CookieBanner";
 import { AfishaPopup } from "@/components/shared/AfishaPopup";
+import { ClosureNotice } from "@/components/shared/ClosureNotice";
 import { PageTransition, TransitionCurtain } from "@/components/providers/PageTransition";
 import { YandexMetrika } from "@/components/providers/YandexMetrika";
 
@@ -470,6 +471,7 @@ export default function RootLayout({
 
         <ScrollProgress />
         <Navbar />
+        <ClosureNotice />
 
         <SmoothScroll>
           <main id="main" className="ar-depth-root">

@@ -753,22 +753,22 @@
   "events": [
     {
       "title": "SMOKE DOG закрыт",
-      "subtitle": "17 и 18 декабря SMOKE DOG закрыт весь день на спецобслуживание, ждём вас 19 декабря",
-      "date": "18.12",
+      "subtitle": "24 и 25 декабря оба этажа SMOKE DOG закрыты на спецобслуживание, ждём вас 26 декабря",
+      "date": "25.12",
       "weekday": "Чт–Пт",
       "time": "",
-      "poster": "/images/events/smoke-dog-closed-17-18-12.jpg",
+      "poster": "/images/events/smoke-dog-closed-24-25-12.jpg",
       "posterHasInfo": true,
       "lineup": [],
       "featured": false
     },
     {
-      "title": "Vocal Show — Лена Чайка",
+      "title": "Vocal Show — Michael Blayze",
       "subtitle": "Живой вокал на первом этаже",
-      "date": "19.12",
+      "date": "26.12",
       "weekday": "Суббота",
       "time": "21:00",
-      "poster": "/images/events/lena-chaika-19-12.jpg",
+      "poster": "/images/events/michael-blayze-26-12.jpg",
       "posterHasInfo": true,
       "lineup": [
         "Живой вокал",
