@@ -777,6 +777,22 @@
       "featured": false
     },
     {
+      "title": "Ужин с приговором",
+      "subtitle": "Иммерсивный детектив в SOUL — в том же здании",
+      "date": "06.02",
+      "weekday": "Суббота",
+      "time": "19:00",
+      "poster": "/images/events/uzhin-s-prigovorom-06-02.svg",
+      "posterHasInfo": false,
+      "lineup": [
+        "Сбор гостей 18:00, начало 19:00",
+        "Билеты и столы: +7 908 133-24-59",
+        "Холодильный пер., 3, стр. 2"
+      ],
+      "reserveUrl": "tel:+79081332459",
+      "featured": false
+    },
+    {
       "title": "Диджей-вечер",
       "subtitle": "Топовые диджеи столицы",
       "date": "Пт–Сб",
